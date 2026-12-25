@@ -1,0 +1,197 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+}
+
+header {
+    background-color: #161616;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #dceafa;
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #173b67;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+button {
+    background-color: #173b67;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #cccccc;
+}
+.opportunities {
+    text-align: center;
+    padding: 40px;
+}
+
+.job {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    width: 60%;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ccc;
+}
+.registration {
+    background: white;
+    width: 400px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.registration h2 {
+    text-align: center;
+    color: #173b67;
+}
+
+.registration label {
+    display: block;
+    margin-top: 15px;
+}
+
+.registration input,
+.registration select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+.registration button {
+    margin-top: 20px;
+    width: 100%;
+}
+.students-section {
+    padding: 30px;
+    text-align: center;
+}
+
+#studentList {
+    margin-top: 20px;
+}
+
+.student-card {
+    background: #f2f2f2;
+    padding: 15px;
+    margin: 10px auto;
+    max-width: 450px;
+    border-radius: 8px;
+    text-align: left;
+}
+.update-section {
+    padding: 30px;
+    text-align: center;
+}
+
+.update-section input {
+    display: block;
+    padding: 10px;
+    width: 250px;
+    margin: 10px auto;
+}
+
+.update-section button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.delete-section {
+    padding: 30px;
+    text-align: center;
+}
+
+.delete-section input {
+    padding: 10px;
+    width: 220px;
+    margin: 10px;
+}
+
+.delete-section button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.job-management {
+    padding: 30px;
+    text-align: center;
+}
+
+.job-management input,
+.job-management textarea {
+    display: block;
+    width: 280px;
+    padding: 10px;
+    margin: 10px auto;
+}
+
+.job-management button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.job-card {
+    background: #f2f2f2;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 450px;
+    border-radius: 8px;
+    text-align: left;
+}
+.application-section {
+    padding: 30px;
+    text-align: center;
+}
+
+.application-section input {
+    display: block;
+    padding: 10px;
+    width: 250px;
+    margin: 10px auto;
+}
+
+.application-card {
+    background: #f2f2f2;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 450px;
+    border-radius: 8px;
+    text-align: left;
+}

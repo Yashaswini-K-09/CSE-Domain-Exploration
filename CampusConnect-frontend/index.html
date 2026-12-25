@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CampusConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CampusConnect</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Companies</a>
+            <a href="#">About</a>
+            <a href="#">Login</a>
+            
+        </nav>
+    </header>
+
+    <section class="hero">
+
+        <h2>Your Career Starts Here!</h2>
+
+        <p>
+            Explore placement opportunities,
+            connect with companies and build
+            your professional future.
+        </p>
+
+        <button id="exploreBtn">Explore Opportunities</button>
+        <button id="Contactus">Contact Us</button>
+        <button id="log">Login</button>
+        <button id="clr">Clear Opportunities</button>
+
+        <p id="message"></p>
+
+    </section>
+    
+
+    <section class="features">
+
+        <div class="card">
+            <h3>100+ Companies</h3>
+            <p>Explore exciting opportunities.</p>
+        </div>
+
+        <div class="card">
+            <h3>500+ Students</h3>
+            <p>Connect with aspiring professionals.</p>
+        </div>
+
+        <div class="card">
+            <h3>Placement Updates</h3>
+            <p>Stay updated with recruitment news.</p>
+        </div>
+        <div class="card">
+            <h3>Interview Preparation</h3>
+            <p>Prepare for upcoming placement interviews.</p>
+
+    </section>
+    <section class="job-management">
+
+    <h2>Placement Opportunities</h2>
+
+    <h3>Add New Job</h3>
+
+    <input type="text"
+           id="company"
+           placeholder="Company Name">
+
+    <input type="text"
+           id="jobRole"
+           placeholder="Job Role">
+
+    <input type="text"
+           id="jobLocation"
+           placeholder="Location">
+
+    <input type="text"
+           id="eligibility"
+           placeholder="Eligibility">
+
+    <textarea
+        id="jobDescription"
+        placeholder="Job Description">
+    </textarea>
+
+    <button id="addJobButton">
+        Add Job
+    </button>
+
+    <p id="jobMessage"></p>
+
+    <hr>
+
+    <h3>Available Jobs</h3>
+
+    <button id="loadJobsButton">
+        View Available Jobs
+    </button>
+
+    <div id="jobList"></div>
+
+</section>
+    <section class="opportunities">
+
+        <h2>Available Opportunities</h2>
+
+        <div id="jobList"></div>
+
+        <button id="showJobs">View Opportunities</button>
+
+    </section>
+    <section class="students-section">
+
+        <h2>Registered Students</h2>
+
+        <button id="viewStudents">
+        View All Students
+        </button>
+
+         <div id="studentList"></div>
+
+    </section>
+    <section class="registration">
+
+    <h2>Student Registration</h2>
+
+    <form id="registrationForm">
+
+        <label>Full Name</label>
+        <input type="text" id="studentName" placeholder="Enter your name">
+
+        <label>USN</label>
+        <input type="text" id="usn" placeholder="Enter your USN">
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <label>Department</label>
+
+        <select id="department">
+            <option value="">Select Department</option>
+            <option value="CSE">Computer Science</option>
+            <option value="ISE">Information Science</option>
+            <option value="ECE">Electronics</option>
+        </select>
+        <label>Phone number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number">
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <p id="formMessage"></p>
+
+</section>
+<section class="update-section">
+
+    <h2>Update Student Details</h2>
+
+    <input
+        type="text"
+        id="updateUSN"
+        placeholder="Enter USN"
+    >
+
+    <input
+        type="text"
+        id="updateName"
+        placeholder="Enter Name"
+    >
+
+    <input
+        type="email"
+        id="updateEmail"
+        placeholder="Enter Email"
+    >
+
+    <input
+        type="text"
+        id="updateDepartment"
+        placeholder="Enter Department"
+    >
+
+    <input
+        type="text"
+        id="updatePhone"
+        placeholder="Enter Phone"
+    >
+
+    <button id="updateButton">
+        Update Student
+    </button>DONEDD
+
+    <p id="updateMessage"></p>
+
+</section>
+<section class="application-section">
+
+    <h2>Apply for a Job</h2>
+
+    <input
+        type="text"
+        id="applicationUSN"
+        placeholder="Enter your USN">
+
+    <input
+        type="number"
+        id="applicationJobId"
+        placeholder="Enter Job ID">
+
+    <button id="applyButton">
+        Apply Now
+    </button>
+
+    <p id="applicationMessage"></p>
+
+    <hr>
+
+    <h2>Track My Applications</h2>
+
+    <input
+        type="text"
+        id="trackingUSN"
+        placeholder="Enter your USN">
+
+    <button id="trackButton">
+        Track Applications
+    </button>
+
+    <div id="applicationList"></div>
+
+</section>
+<section class="admin-section">
+
+    <h2>Placement Officer – Application Management</h2>
+
+    <button id="adminLoadButton">
+        View All Applications
+    </button>
+
+    <div id="adminApplicationList"></div>
+
+</section>
+<section class="delete-section">
+
+    <h2>Delete Student</h2>
+
+    <input
+        type="text"
+        id="deleteUSN"
+        placeholder="Enter Student USN"
+    >
+
+    <button id="deleteButton">
+        Delete Student
+    </button>
+
+    <p id="deleteMessage"></p>
+
+</section>
+<section class="search-section">
+
+    <h2>Search Student</h2>
+
+    <input
+        type="text"
+        id="searchUSN"
+        placeholder="Enter Student USN"
+    >
+
+    <button id="searchButton">
+        Search
+    </button>
+
+    <div id="searchResult"></div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+
+</html>
